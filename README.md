@@ -1,5 +1,1 @@
-- 👋 Hi, I’m @YannickDurindel
-- 👀 I just push nice tools I develop for my personnal use, and also to keep backup of important stuff.
-- 🌱 Most things I push are in private, don't be surprised to see not much.
-- 💞️ I’m looking to collaborate with anyone who likes to innovate and make things people want :)
-- 📫 How to reach me : yannick@hydrodomus.com
+
